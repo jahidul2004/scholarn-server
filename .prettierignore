@@ -1,0 +1,10 @@
+*.env
+.env
+node_modules
+dist
+/.vscode
+.DS_Store
+./distribution
+coverage
+logs
+./dist
